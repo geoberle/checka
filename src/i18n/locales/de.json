@@ -1,0 +1,32 @@
+{
+  "app": {
+    "name": "Checka",
+    "tagline": "Dein täglicher Lernbegleiter"
+  },
+  "nav": {
+    "home": "Start",
+    "admin": "Verwaltung",
+    "learner": "Lernen"
+  },
+  "admin": {
+    "title": "Verwaltung",
+    "missions": "Missionen",
+    "approvals": "Freigaben",
+    "learners": "Lernende"
+  },
+  "learner": {
+    "title": "Mein Lernen",
+    "dailyQueue": "Heute zu üben",
+    "nothingDue": "Alles erledigt für heute!",
+    "startLesson": "Los geht's"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Etwas ist schiefgelaufen",
+    "back": "Zurück",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten"
+  }
+}
