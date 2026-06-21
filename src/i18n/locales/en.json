@@ -1,0 +1,32 @@
+{
+  "app": {
+    "name": "Checka",
+    "tagline": "Your daily learning companion"
+  },
+  "nav": {
+    "home": "Home",
+    "admin": "Admin",
+    "learner": "Learn"
+  },
+  "admin": {
+    "title": "Admin",
+    "missions": "Missions",
+    "approvals": "Approvals",
+    "learners": "Learners"
+  },
+  "learner": {
+    "title": "My Learning",
+    "dailyQueue": "Due today",
+    "nothingDue": "All done for today!",
+    "startLesson": "Let's go"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit"
+  }
+}
